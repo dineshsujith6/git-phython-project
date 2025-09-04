@@ -1,2 +1,2 @@
-# git-phython-project
+# git-python-project
 python projects
